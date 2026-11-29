@@ -1,24 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meal Suggestion App</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nehir Nemli — New Media and Communication portfolio.">
+  <title>Nehir Nemli — Selected Work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Find Your Perfect Meal</h1>
-        <div id="question-area" class="question-area">
-            <p id="question-text" class="question-text"></p>
-            <div id="options-container" class="options-container"></div>
+  <div class="topline"><span>NEHİR NEMLİ</span><span>NEW MEDIA & COMMUNICATION · 2026</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home">NN<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">MENU <span>＋</span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#work">Selected work</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="hero-meta"><span>PORTFOLIO / 01—26</span><span>BASED IN İZMİR, TÜRKİYE</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">A CREATIVE PRACTICE IN PROGRESS</p>
+          <h1 class="reveal">Ideas become<br><em>experiences.</em></h1>
+          <p class="hero-intro reveal">I’m Nehir — a New Media and Communication student interested in digital storytelling, visual culture and interactive experiences.</p>
+          <a class="text-link reveal" href="#work">EXPLORE MY WORK <span>↘</span></a>
         </div>
-        <div id="result-area" class="result-area hidden">
-            <p id="result-text" class="result-text"></p>
-            <button id="restart-button" class="restart-button">Start Over</button>
+        <div class="hero-art reveal" aria-label="Abstract editorial portrait placeholder">
+          <div class="art-frame">
+            <div class="art-circle"></div><div class="art-line"></div>
+            <span class="art-note">A VISUAL<br>POINT OF VIEW</span>
+            <span class="art-index">FIG. 01</span>
+          </div>
+          <p class="art-caption">PERSONAL ARCHIVE / 2026</p>
         </div>
-    </div>
-    <script src="script.js"></script>
+      </div>
+      <div class="hero-bottom"><span>CREATIVE THINKING · DIGITAL MAKING</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span>A LITTLE CONTEXT</span></div>
+      <div class="about-grid">
+        <h2>Curious by nature.<br><em>Creative by choice.</em></h2>
+        <div class="about-text">
+          <p>I study New Media and Communication at Yaşar University. I’m drawn to the ways stories, design and technology shape how people experience the world.</p>
+          <p>My work moves between content creation, visual research and interactive media. I enjoy turning an idea into something people can explore, respond to and remember.</p>
+          <div class="about-facts"><span>01 — STORYTELLING</span><span>02 — VISUAL CULTURE</span><span>03 — INTERACTION</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-label"><span>02 / SELECTED WORK</span><span>CHOOSE A WAY IN</span></div>
+      <div class="work-heading">
+        <h2>Selected <em>projects.</em></h2>
+        <p>Explore the work through a lens that interests you. Your choice changes what you see first.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects by focus">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All work <span>01</span></button>
+        <button class="filter-btn" data-filter="interaction" aria-pressed="false">Interactive media <span>01</span></button>
+        <button class="filter-btn" data-filter="story" aria-pressed="false">Storytelling <span>01</span></button>
+      </div>
+      <p class="response-note" id="response-note" aria-live="polite">A complete view — start anywhere.</p>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-tags="interaction story">
+          <a class="project-visual" href="https://nehirnemli.github.io/The-Perfect-Alibi/" target="_blank" rel="noopener">
+            <span class="visual-number">CASE 001</span><span class="visual-title">THE<br>PERFECT<br><em>ALIBI.</em></span><span class="visual-stamp">OPEN CASE ↗</span>
+          </a>
+          <div class="project-info">
+            <div><p class="project-type">INTERACTIVE MEDIA · 2026</p><h3>The Perfect Alibi</h3><p class="project-desc">An interactive detective mystery where visitors examine evidence, follow a timeline and make their own final decision.</p></div>
+            <a class="arrow-link" href="https://nehirnemli.github.io/The-Perfect-Alibi/" target="_blank" rel="noopener" aria-label="Open The Perfect Alibi">↗</a>
+          </div>
+          <div class="tag-row"><span>AGENCY</span><span>POSSIBILITY</span><span>JAVASCRIPT</span></div>
+        </article>
+        <div class="work-aside">
+          <span class="aside-mark">“</span>
+          <p>Good digital experiences don’t just deliver information. They invite people to take part.</p>
+          <span class="aside-credit">A PRINCIPLE I BRING INTO MY WORK</span>
+        </div>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No project in this category yet. Try another perspective.</p>
+    </section>
+
+    <section class="approach section-pad">
+      <div class="section-label"><span>03 / APPROACH</span><span>HOW I LIKE TO WORK</span></div>
+      <div class="approach-grid">
+        <h2>Observe.<br>Connect.<br><em>Create.</em></h2>
+        <div class="approach-list">
+          <div><span>01</span><p><b>Start with curiosity.</b><br>Look closely at people, platforms and everyday digital habits.</p></div>
+          <div><span>02</span><p><b>Shape the story.</b><br>Find a clear point of view and build a visual language around it.</p></div>
+          <div><span>03</span><p><b>Make it interactive.</b><br>Give audiences a meaningful role in the experience.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="section-label"><span>04 / CONTACT</span><span>LET’S CONNECT</span></div>
+      <h2>Have an idea?<br><em>Let’s make it real.</em></h2>
+      <p>For collaborations, projects or just a good conversation.</p>
+      <a class="contact-link" href="mailto:nehir.nemli@example.com">GET IN TOUCH <span>↗</span></a>
+      <p class="small-note">Replace the sample email address with your preferred contact email before publishing.</p>
+    </section>
+  </main>
+
+  <footer class="footer section-pad">
+    <a class="wordmark" href="#home">NN<span>.</span></a>
+    <span>DESIGNED & DEVELOPED BY NEHİR NEMLİ</span>
+    <a href="#home">BACK TO TOP ↑</a>
+    <span>© 2026</span>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
-
