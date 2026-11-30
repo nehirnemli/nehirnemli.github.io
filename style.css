@@ -46,3 +46,53 @@
  .case-reel .observer-art,.case-reel .folder-art,.case-reel .note-art,.case-reel .gallery-art{height:220px!important;max-height:220px!important;flex-basis:220px!important;}
  .case-reel .frame-caption{font-size:6px!important;}
 }
+
+/* Photographic film archive: real images, fixed frame geometry, horizontal scroll */
+.case-reel{display:block!important;overflow:hidden!important}
+.case-reel .filmstrip{display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;gap:18px!important;width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;padding:22px 8px 30px!important;scroll-snap-type:x mandatory!important;-webkit-overflow-scrolling:touch!important}
+.case-reel .film-frame{position:relative!important;display:flex!important;flex:0 0 300px!important;flex-direction:column!important;width:300px!important;min-width:300px!important;max-width:300px!important;height:270px!important;min-height:270px!important;max-height:270px!important;margin:0!important;padding:24px 12px 28px!important;background:#eee6d6!important;overflow:hidden!important;scroll-snap-align:start!important;box-shadow:0 8px 22px #0003!important}
+.case-reel .film-frame:before,.case-reel .film-frame:after{content:""!important;position:absolute!important;left:0!important;right:0!important;height:10px!important;background:repeating-linear-gradient(90deg,#302624 0 10px,transparent 10px 19px)!important;opacity:.85!important;z-index:2!important}
+.case-reel .film-frame:before{top:5px!important}.case-reel .film-frame:after{bottom:5px!important}
+.case-reel .frame-index{display:block!important;position:static!important;height:14px!important;flex:0 0 14px!important;margin:0 4px 8px!important;font-size:7px!important;letter-spacing:.15em!important;color:#51443a!important}
+.case-reel .film-frame img{display:block!important;position:static!important;width:100%!important;height:190px!important;min-height:190px!important;max-height:190px!important;flex:0 0 190px!important;object-fit:cover!important;object-position:center!important;filter:saturate(.82)!important}
+.case-reel .frame-caption{position:static!important;display:block!important;height:16px!important;flex:0 0 16px!important;margin:8px 0 0!important;text-align:center!important;font-size:7px!important;letter-spacing:.13em!important;color:#51443a!important}
+@media(max-width:700px){
+ .case-reel .filmstrip{gap:12px!important;padding:16px 6vw 24px 2px!important;margin-right:-6vw!important;width:auto!important}
+ .case-reel .film-frame{flex-basis:245px!important;width:245px!important;min-width:245px!important;max-width:245px!important;height:245px!important;min-height:245px!important;max-height:245px!important;padding:22px 10px 26px!important}
+ .case-reel .film-frame img{height:165px!important;min-height:165px!important;max-height:165px!important;flex-basis:165px!important}
+}
+
+/* Case explorer: Agency + Reciprocity, with accessible button controls. */
+.case-explorer{max-width:1100px;margin:62px auto 0;padding:34px 0 38px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.case-explorer-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:25px}
+.case-explorer-heading h3{font:500 clamp(34px,4.5vw,54px)/.98 var(--serif);letter-spacing:-.045em;margin:10px 0 0}
+.case-explorer-heading h3 em{color:var(--brown);font-weight:500}
+.case-view-controls{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}
+.case-view-button{display:flex;align-items:center;gap:13px;padding:12px 17px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:600 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.case-view-button span{letter-spacing:.02em}
+.case-view-button:hover,.case-view-button:focus-visible{border-color:var(--brown);outline:2px solid transparent;outline-offset:3px}
+.case-view-button.active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.case-view-panel{min-height:190px;padding:28px 30px;background:#e9e0d1;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.72fr);column-gap:42px;align-content:center}
+.case-view-eyebrow{grid-column:1/-1;color:var(--brown)}
+.case-view-title{font:500 clamp(25px,3vw,36px)/1.08 var(--serif);letter-spacing:-.03em;margin:12px 0}
+.case-view-text{font-size:13px;line-height:1.8;max-width:560px;margin:12px 0}
+.case-view-response{align-self:center;margin:0;padding:17px 0 17px 20px;border-left:1px solid #b6a58e;color:#5f4b40;font:italic 17px/1.5 var(--serif)}
+.filmstrip{scrollbar-width:thin;scrollbar-color:#9a8872 #e7dfd2}
+.filmstrip:focus-visible{outline:2px solid var(--brown);outline-offset:5px}
+@media(max-width:700px){
+ .case-explorer{margin:48px 0 0;padding:30px 0}
+ .case-explorer-heading{display:block;margin-bottom:20px}
+ .case-explorer-heading h3{font-size:39px}
+ .case-view-controls{display:grid;grid-template-columns:1fr;gap:8px}
+ .case-view-button{width:100%;justify-content:flex-start;padding:13px 15px;font-size:9px}
+ .case-view-panel{display:block;min-height:0;padding:23px 19px}
+ .case-view-title{font-size:28px}
+ .case-view-text{font-size:13px}
+ .case-view-response{margin-top:18px;padding:12px 0 0;border-left:0;border-top:1px solid #b6a58e;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.case-view-button{transition:none!important}.filmstrip{scroll-behavior:auto!important}}
+.hero-explore{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:center}
+.hero-explore>span{font-size:7px;letter-spacing:.15em;color:var(--muted);margin-right:3px}
+.hero-explore button{border:1px solid var(--line);border-radius:30px;background:transparent;color:var(--ink);padding:8px 11px;font:600 7px var(--sans);letter-spacing:.1em;cursor:pointer}
+.hero-explore button:hover,.hero-explore button:focus-visible{background:var(--ink);color:var(--paper);outline:2px solid transparent;outline-offset:3px}
+@media(max-width:700px){.hero-bottom{gap:14px;align-items:center}.hero-explore{justify-content:flex-start;max-width:100%;gap:5px}.hero-explore>span{width:100%;font-size:6px}.hero-explore button{font-size:7px;padding:8px 9px}.hero-bottom>a{margin-left:auto}}

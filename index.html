@@ -14,7 +14,7 @@
 <section class="hero" id="home">
  <div class="hero-meta"><span>NEW MEDIA & COMMUNICATION</span><span>İZMİR · 2026</span></div>
  <div class="hero-center"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><h1>portfolio</h1><p class="signature">Nehir Nemli</p><p class="hero-note">A PERSONAL<br>CREATIVE SPACE</p></div>
- <div class="hero-bottom"><span>VISUAL STORYTELLING · DIGITAL CULTURE · INTERACTIVE MEDIA</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+ <div class="hero-bottom"><span>VISUAL STORYTELLING · DIGITAL CULTURE · INTERACTIVE MEDIA</span><div class="hero-explore"><span>CHOOSE YOUR LENS</span><button type="button" data-case-view="story" data-scroll-to-case>STORY</button><button type="button" data-case-view="interaction" data-scroll-to-case>INTERACTION</button><button type="button" data-case-view="design" data-scroll-to-case>DESIGN</button></div><a href="#about">SCROLL TO EXPLORE ↓</a></div>
 </section>
 <section class="about section" id="about">
  <div class="section-label"><span>01 / A LITTLE ABOUT ME</span><span>THE PERSON BEHIND THE WORK</span></div>
@@ -31,8 +31,20 @@
 <section class="work section" id="work">
  <div class="section-label"><span>02 / SELECTED WORK</span><span>ONE CASE, MANY DETAILS</span></div>
  <div class="work-heading"><h2>Made with<br><em>curiosity.</em></h2><p>I believe a good digital experience does more than show information — it invites people to take part.</p></div>
- <div class="filters" role="group" aria-label="Filter project"><button class="filter active" data-filter="all" aria-pressed="true">ALL WORK</button><button class="filter" data-filter="interactive" aria-pressed="false">INTERACTIVE</button><button class="filter" data-filter="story" aria-pressed="false">STORYTELLING</button></div>
- <p class="filter-message" id="filter-message" aria-live="polite">A selected project from my interactive media practice.</p>
+ <section class="case-explorer" aria-labelledby="case-explorer-title">
+  <div class="case-explorer-heading"><span class="eyebrow">CHOOSE YOUR PERSPECTIVE</span><h3 id="case-explorer-title">How would you like to<br><em>explore this case?</em></h3></div>
+  <div class="case-view-controls" role="group" aria-label="Choose how to explore The Perfect Alibi">
+   <button class="case-view-button active" type="button" data-case-view="story" aria-pressed="true">01 <span>The story</span></button>
+   <button class="case-view-button" type="button" data-case-view="interaction" aria-pressed="false">02 <span>The interaction</span></button>
+   <button class="case-view-button" type="button" data-case-view="design" aria-pressed="false">03 <span>The design</span></button>
+  </div>
+  <div class="case-view-panel" aria-live="polite" aria-atomic="true">
+   <span class="eyebrow case-view-eyebrow">THE STORY</span>
+   <h4 class="case-view-title">One evening. Four suspects. One unanswered question.</h4>
+   <p class="case-view-text">The Perfect Alibi begins at an invitation-only gallery preview. After an incident interrupts the evening, visitors follow the story, meet the suspects and decide what they believe happened.</p>
+   <p class="case-view-response">You chose the narrative route. Start with the setting, then follow the case as it unfolds.</p>
+  </div>
+ </section>
  <article class="project" data-tags="interactive story">
   <a class="project-art" href="https://nehirnemli.github.io/The-Perfect-Alibi/" target="_blank" rel="noopener">
    <span class="case-label">CASE FILE Nº 001 · NMED 3203</span><span class="orbit">✦</span><div class="art-title">THE PERFECT<br><i>ALIBI</i></div><span class="art-bottom">AN INTERACTIVE DETECTIVE MYSTERY <b>OPEN CASE ↗</b></span>
@@ -41,12 +53,12 @@
  </article>
  <div class="work-footnote"><span>✳</span><p>Not a long list of projects — just a closer look at one experience, the ideas behind it and the details that make it interactive.</p></div>
  <section class="case-reel" aria-label="A visual archive inspired by The Perfect Alibi">
-  <div class="reel-heading"><div><span class="eyebrow">A VISUAL ARCHIVE · CASE 001</span><h3>Little details.<br><em>Big stories.</em></h3></div><p>A few frames from the world of clues, observation and visual storytelling.</p></div>
-  <div class="filmstrip" tabindex="0" aria-label="Scrollable film strip">
-   <article class="film-frame film-observer"><span class="frame-index">FRAME 01</span><div class="observer-art"><span>THE OBSERVER</span><strong>N.N.</strong><i>VISUAL NOTES · 2026</i></div><span class="frame-caption">THE EYE BEHIND THE STORY</span></article>
-   <article class="film-frame film-folder"><span class="frame-index">FRAME 02</span><div class="folder-art"><span>PRIVATE ARCHIVE</span><strong>CASE<br>NO. 001</strong><i>THE PERFECT ALIBI</i><b>✳</b></div><span class="frame-caption">EVERY DETAIL MATTERS</span></article>
-   <article class="film-frame film-note"><span class="frame-index">FRAME 03</span><div class="note-art"><small>INVESTIGATION NOTES</small><strong>Look closer.</strong><p>One story.<br>Four suspects.<br>Countless details.</p><span>— N.N.</span></div><span class="frame-caption">THE ART OF NOTICING</span></article>
-   <article class="film-frame film-gallery"><span class="frame-index">FRAME 04</span><div class="gallery-art"><span class="gallery-orbit">✧</span><strong>THE<br>GALLERY</strong><small>AN EVENING · AN INCIDENT</small></div><span class="frame-caption">WHERE THE STORY BEGINS</span></article>
+  <div class="reel-heading"><div><span class="eyebrow">A VISUAL NOTEBOOK · 2026</span><h3>Little details.<br><em>Big stories.</em></h3></div><p>A few photographs from my own visual archive — moments, places and details that inspire the way I observe and tell stories.</p></div>
+  <div class="filmstrip" tabindex="0" aria-label="Scrollable photographic film strip">
+   <figure class="film-frame"><span class="frame-index">FRAME 01 · VISUAL NOTES</span><img src="archive-frame-01.jpg" alt="A page from Nehir’s photography portfolio showing a film strip of city and travel photographs"><figcaption class="frame-caption">COLLECTED MOMENTS</figcaption></figure>
+   <figure class="film-frame"><span class="frame-index">FRAME 02 · OBSERVATION</span><img src="archive-frame-02.jpg" alt="A photograph of two people watching a train at a station"><figcaption class="frame-caption">THE ART OF NOTICING</figcaption></figure>
+   <figure class="film-frame"><span class="frame-index">FRAME 03 · BEHIND THE FRAME</span><img src="archive-frame-03.jpg" alt="A visitor looking at a photographic portfolio page in a gallery-like space"><figcaption class="frame-caption">LOOK CLOSER</figcaption></figure>
+   <figure class="film-frame"><span class="frame-index">FRAME 04 · DETAILS</span><img src="archive-frame-04.jpg" alt="A contact sheet of small landscape and city photographs"><figcaption class="frame-caption">SMALL DETAILS, BIG STORIES</figcaption></figure>
   </div>
   <div class="reel-footer"><span>↔</span> DRAG TO EXPLORE THE ARCHIVE</div>
  </section>
@@ -59,8 +71,8 @@
 </section>
 <section class="contact section" id="contact">
  <div class="section-label"><span>04 / CONTACT</span><span>LET'S START A CONVERSATION</span></div>
- <div class="contact-box"><span class="contact-star">✦</span><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let's make<br><em>something meaningful.</em></h2><a class="contact-button" href="mailto:nehirnemli@gmail.com">GET IN TOUCH ↗</a><div class="contact-meta"><span>İZMİR, TÜRKİYE</span><a href="https://www.instagram.com/nehirnemli/" target="_blank" rel="noopener">@nehirnemli</a><a href="mailto:nehirnemli@gmail.com">nehirnemli@gmail.com</a></div></div>
+ <div class="contact-box"><span class="contact-star">✦</span><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let's make<br><em>something meaningful.</em></h2><a class="contact-button" href="mailto:nehirnemli@gmail.com">GET IN TOUCH ↗</a><div class="contact-meta"><span>İZMİR, TÜRKİYE</span><a href="https://www.instagram.com/nehirnemli/" target="_blank" rel="noopener">@nehirnemli</a><a href="mailto:nehirnemli@gmail.com">nehirnemli@gmail.com</a><a href="https://github.com/nehirnemli" target="_blank" rel="noopener">GITHUB ↗</a></div></div>
 </section>
-</main><footer><a class="logo" href="#home">✳ NN</a><span>MADE WITH CURIOSITY · 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
+</main><footer><a class="logo" href="#home">✳ NN</a><span>© 2026 NEHIR NEMLI · MADE WITH CURIOSITY</span><a href="#home">BACK TO TOP ↑</a></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="script.js"></script>
 </body></html>
