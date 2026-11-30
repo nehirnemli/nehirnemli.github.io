@@ -26,3 +26,23 @@
  .process h2{margin:38px 0 28px}.interest-cards{grid-template-columns:1fr;gap:12px}.interest-card{height:150px;padding:18px}.interest-card b{font-size:29px}.process-note{text-align:left;line-height:1.7}.contact-box{margin-top:30px;padding:65px 17px 22px}.contact-box h2{font-size:clamp(42px,11vw,58px)}.contact-star{right:8%;top:18px;font-size:45px}.contact-meta{display:flex;flex-direction:column;align-items:center;gap:13px;margin-top:45px;padding-top:17px;font-size:7px}.contact-meta a{font-size:7px;letter-spacing:.1em}footer{padding:22px 6vw;gap:14px;font-size:7px}footer .logo{font-size:23px}
 }
 @media(max-width:380px){.hero h1{font-size:19vw}.hero-meta,.hero-bottom{font-size:5px}.project-art{height:285px}.art-bottom{font-size:6px}.contact-meta{letter-spacing:.06em}}
+
+
+/* FINAL SAFETY FIX: keep the archive as a true horizontal film strip. */
+.case-reel{display:block!important;max-width:none!important;}
+.case-reel .filmstrip{display:flex!important;flex-direction:row!important;align-items:stretch!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;width:100%!important;max-width:100%!important;}
+.case-reel .film-frame{display:flex!important;flex:0 0 265px!important;flex-direction:column!important;width:265px!important;min-width:265px!important;max-width:265px!important;height:340px!important;min-height:340px!important;max-height:340px!important;overflow:hidden!important;}
+.case-reel .film-frame img{display:block!important;width:100%!important;height:255px!important;max-width:100%!important;max-height:255px!important;object-fit:cover!important;}
+.case-reel .observer-art,.case-reel .folder-art,.case-reel .note-art,.case-reel .gallery-art{display:flex!important;width:100%!important;height:255px!important;max-height:255px!important;flex:0 0 255px!important;overflow:hidden!important;}
+.case-reel .observer-art{background:linear-gradient(145deg,#d8cbb2,#8e7b68);color:#4b3430;padding:24px 20px;flex-direction:column;justify-content:space-between;position:relative;}
+.case-reel .observer-art:after{content:"✧";position:absolute;right:18px;top:38px;font-size:50px;color:#f7f0e3;}
+.case-reel .observer-art span,.case-reel .observer-art i{font-size:8px;letter-spacing:.16em;font-style:normal;}
+.case-reel .observer-art strong{font:italic 76px/.9 var(--serif);align-self:center;color:#51282c;}
+.case-reel .frame-caption{position:absolute!important;bottom:15px!important;left:12px!important;right:12px!important;height:auto!important;}
+@media(max-width:700px){
+ .case-reel{margin:72px -6vw 0!important;padding:42px 6vw 28px!important;}
+ .case-reel .filmstrip{margin-right:-6vw!important;padding:12px 6vw 22px 2px!important;gap:12px!important;}
+ .case-reel .film-frame{flex-basis:225px!important;width:225px!important;min-width:225px!important;max-width:225px!important;height:300px!important;min-height:300px!important;max-height:300px!important;padding:22px 11px 27px!important;}
+ .case-reel .observer-art,.case-reel .folder-art,.case-reel .note-art,.case-reel .gallery-art{height:220px!important;max-height:220px!important;flex-basis:220px!important;}
+ .case-reel .frame-caption{font-size:6px!important;}
+}
