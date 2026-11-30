@@ -1,13 +1,25 @@
-# Project Note — Nehir Nemli Personal Portfolio
+# Project Note — Personal Portfolio
 
-**Interaction promise:** Visitors do not just view my portfolio; they choose how to explore it.
+## 1. Promise
 
-This website presents my interests and selected work through an editorial-inspired visual identity. The design uses a warm cream background, muted brown and burgundy accents, expressive serif typography, star motifs and layered frames. The aim is to make the portfolio feel like a personal creative publication rather than a conventional list of information.
+My portfolio invites visitors to get to know my creative interests by choosing how they explore my work. Instead of presenting everything in one fixed order, the site offers different perspectives and responds to the visitor’s choice. This promise appears through the portfolio controls and continues as visitors move through the page.
 
-The website contains the required sections: header and navigation, hero, about, selected work, contact and footer. The hero introduces the portfolio with oversized typography and a handwritten-style signature. The About section combines a short introduction with a personal portrait. The selected work section focuses on *The Perfect Alibi*, an interactive detective mystery developed for Interactive Media Applications. The original project remains published separately and is linked from its portfolio presentation. A further section introduces the themes that inspire my creative practice, including visual storytelling, digital culture and creative experimentation.
+## 2. Premises and theory
 
-The interaction is based on two premises. **Agency** is expressed through the project filters, which let visitors choose whether to explore the work through an interactive-media or storytelling perspective. **Reciprocity** is expressed through the interface response: after a selection, the page updates the project view and displays a contextual message that acknowledges the visitor's choice. This makes navigation part of the experience rather than a passive action.
+The first premise is **Agency**. Visitors can choose how they explore the portfolio rather than follow a route decided entirely by me. This reflects Wardrip-Fruin et al.’s (2009) discussion of agency: an action should have a meaningful effect, not simply look interactive. I keep the choices limited so the experience stays clear; visitors can only choose among the perspectives I provide.
 
-GSAP is used for a subtle entrance animation and transitions when the visitor changes the filter. The animation supports the visual style without distracting from the content. The navigation adapts to mobile screens through a collapsible menu, and the layout changes to a single-column structure on smaller devices. Dedicated mobile spacing, typography, project-card sizing and contact-link styling keep the experience readable and prevent horizontal overflow.
+The second premise is **Reciprocity**. After a visitor makes a selection, the interface responds with an updated project view and a contextual message. Rafaeli and Sudweeks (1997) discuss interactivity as a process of responses between participants. I use this idea to make the site feel more like an exchange than a static gallery. The response is brief so it does not distract from the work.
 
-The portfolio currently highlights one substantial course project rather than presenting unfinished or hypothetical work as completed projects. This keeps the content honest while allowing the design, personal introduction and interactive presentation to communicate my interests. The final submission will include the two required course readings and the confirmed Interaction Atlas reference.
+## 3. Libraries and decisions
+
+I used GSAP for controlled interface motion because its timeline-based animations make transitions easier to manage. I kept the visual language restrained so movement supports the editorial layout. I avoided more complex effects and prioritised an interaction I can explain and adjust.
+
+## 4. What testing taught me
+
+Testing on a computer and phone showed that some decorative details and spacing did not translate equally well to smaller screens. I adjusted the responsive presentation and simplified crowded elements. The content remains accessible without using the interactive controls.
+
+## References
+
+Wardrip-Fruin, N., et al. (2009). *Agency Reconsidered*.
+
+Rafaeli, S., & Sudweeks, F. (1997). *Networked Interactivity*.
