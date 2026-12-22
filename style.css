@@ -78,10 +78,10 @@
 .archive-podcast .archive-card-art{background:#eee6d9}
 .archive-museum .archive-card-art{background:#51282c;color:#f3ead8}
 .archive-museum .archive-index,.archive-museum .archive-card-art>i{color:#d6c4a7}
-.archive-reveal{position:absolute;inset:0;background:#302624ed;color:#f7f0e3;padding:34px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(10px);transition:opacity .3s ease,transform .3s ease}
-.archive-reveal b{font:500 25px/1.1 var(--serif);color:#e1c9a5}
-.archive-reveal p{max-width:390px;font-size:13px;line-height:1.8;color:#eee4d5}
-.archive-reveal span{font-size:7px;letter-spacing:.16em;color:#c6ad87;margin-top:14px}
+.archive-reveal{position:absolute;inset:0;background:transparent;color:#51282c;padding:34px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(10px);transition:opacity .3s ease,transform .3s ease}
+.archive-reveal b{font:500 25px/1.1 var(--serif);color:#51282c}
+.archive-reveal p{max-width:390px;font-size:13px;line-height:1.8;color:#756d61}
+
 .archive-card:hover .archive-reveal,.archive-card:focus-within .archive-reveal{opacity:1;transform:translateY(0)}
 .archive-card:hover .archive-card-art{transform:translateY(-3px)}
 .archive-card-caption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 2px 0;color:#f3ead8}
@@ -92,3 +92,13 @@
 /* Archive cards remain text-led; click to open the full work. */
 .archive-card{display:block;color:inherit;text-decoration:none;cursor:pointer}
 .archive-card:focus-visible{outline:2px solid #c6ad87;outline-offset:5px}
+
+/* Keep archive cards text-led: hover reveals description only, never artwork previews. */
+.archive-card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.archive-card:focus-visible{outline:2px solid #c6ad87;outline-offset:5px}
+.archive-card-art>strong,.archive-card-art>i,.archive-index{transition:opacity .2s ease}
+.archive-card:hover .archive-card-art>strong,.archive-card:hover .archive-card-art>i,.archive-card:hover .archive-index{opacity:0}
+.archive-card:hover .archive-reveal,.archive-card:focus-visible .archive-reveal{opacity:1;transform:translateY(0)}
+.archive-museum .archive-reveal{color:#f3ead8}
+.archive-museum .archive-reveal b{color:#e1c9a5}
+.archive-museum .archive-reveal p{color:#eee4d5}
