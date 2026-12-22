@@ -1,26 +1,24 @@
-# Reciprocity — Listening Grove
+# Reciprocity · Listening Grove
 
-**Course:** NMED 3203 · In-Class Make-up Assignment  
 **Premise:** Reciprocity
 
 ## What I made
-The forest remembers the visitor and answers their pattern.
+An interactive grove that changes its response as the visitor returns and greets it.
 
 ## What changed
-I created a new interaction and response rule for this premise rather than leaving the original example unchanged. The page is self-contained and uses HTML, CSS and JavaScript.
+I added a chorus response state. The first two greetings make individual trees respond; the third greeting moves the grove into a shared response. A pause then makes the grove settle while retaining the exchange until reset.
 
 ## How to use
-Open the page and follow the on-screen instruction. Use the buttons, keyboard or pointer to trigger the interaction. The response is visible on the page.
+Select “Tap to greet” three times. Then select “Pause / listen” to see the next response state. “Begin again” resets the exchange.
 
-## Input → rule → response
-See the on-page explanation/diagram. The interaction is designed so the visitor can understand how their action changes the system.
+## Response state
+Entry rule: three greetings → visible behaviour: all trees sway and glow together → possible next turn: visitor pauses and the grove settles.
 
-## Quick participant check
-**To complete before presentation:** ask one person to try the page without explaining it first. Record what they did, what they expected, and whether the response was clear. Do not report a test that has not been conducted.
+## Participant check
+A participant test still needs to be conducted and recorded before claiming user-test results.
 
-## AI use note
-AI assistance was used to help draft and debug parts of the HTML, CSS and JavaScript. The interaction concept and final choices were reviewed for this course submission.
+## AI use
+ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I changed the initial generic “trees glow” response into a three-stage exchange with a chorus state and a pause/settle next turn.
 
 ## Credits
-- Interactive Media Applications lab., Mert Seven, PhD — course premise and reference materials.
-
+Interactive Media Applications lab., Mert Seven, PhD.
