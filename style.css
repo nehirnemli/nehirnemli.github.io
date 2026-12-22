@@ -102,3 +102,11 @@
 .archive-museum .archive-reveal{color:#f3ead8}
 .archive-museum .archive-reveal b{color:#e1c9a5}
 .archive-museum .archive-reveal p{color:#eee4d5}
+
+
+/* Prevent archive card hover text from blending with the artwork underneath. */
+.archive-card-art{position:relative}
+.archive-reveal{z-index:2;background:#e9e2d2}
+.archive-getir .archive-reveal{background:#d9cbb7}
+.archive-podcast .archive-reveal{background:#eee6d9}
+.archive-museum .archive-reveal{background:#51282c}
