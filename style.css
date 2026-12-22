@@ -89,12 +89,6 @@
 .archive-card-caption span{font-size:7px;letter-spacing:.13em;color:#c9bdae;text-align:right}
 @media(max-width:700px){.archive-group{margin-top:34px}.archive-group-heading{align-items:flex-start;line-height:1.6}.archive-grid{grid-template-columns:1fr;gap:20px}.archive-card-art{height:260px;padding:22px}.archive-card-art>strong{font-size:52px}.archive-reveal{opacity:1;transform:none;background:linear-gradient(0deg,#302624e8,transparent 82%);justify-content:flex-end;padding:22px}.archive-reveal p{font-size:11px;line-height:1.55;margin:8px 0}.archive-reveal span{display:none}.archive-card-caption b{font-size:18px}}
 
-/* Real project previews inside the existing archive cards */
-.archive-card-art{cursor:pointer}
-.archive-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#e9e2d2;opacity:0;transition:opacity .35s ease;z-index:-1}
-.archive-card:hover .archive-preview,.archive-card:focus-within .archive-preview{opacity:1}
-.archive-card:hover .archive-card-art>strong,.archive-card:hover .archive-card-art>i,.archive-card:hover .archive-index{opacity:0;transition:opacity .2s ease}
-.archive-reveal{background:linear-gradient(0deg,#302624f2 0%,#302624bd 55%,#30262418 100%)}
-.archive-museum .archive-preview{object-fit:cover;background:#302624}
-.archive-museum .archive-reveal{opacity:1;transform:none;background:linear-gradient(0deg,#302624ef 0%,#30262470 42%,transparent 100%);justify-content:flex-end}
-.archive-museum .archive-reveal p{margin-bottom:0}
+/* Archive cards remain text-led; click to open the full work. */
+.archive-card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.archive-card:focus-visible{outline:2px solid #c6ad87;outline-offset:5px}
