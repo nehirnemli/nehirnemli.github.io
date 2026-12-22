@@ -46,3 +46,23 @@
  .case-reel .observer-art,.case-reel .folder-art,.case-reel .note-art,.case-reel .gallery-art{height:220px!important;max-height:220px!important;flex-basis:220px!important;}
  .case-reel .frame-caption{font-size:6px!important;}
 }
+
+
+/* SDG project cover — scoped to this project only */
+.sdg-project-art{background:#d8dfd1;color:#263a32}
+.sdg-project-art:before{width:340px;height:340px;right:-95px;top:45px;border-color:#637b69;border-radius:50%;box-shadow:0 0 0 28px #718b6b18,0 0 0 58px #718b6b12}
+.sdg-project-art .case-label{color:#405b4b}
+.sdg-cover-visual{position:absolute;inset:50px 8% 55px;display:flex;align-items:center;justify-content:center}
+.sdg-ui-card{position:relative;z-index:1;width:min(440px,65%);min-height:210px;padding:25px 30px;background:#f5f1e6;color:#2c4638;box-shadow:15px 17px 0 #718b6b55;transform:rotate(-4deg);display:flex;flex-direction:column;justify-content:space-between}
+.sdg-ui-kicker,.sdg-ui-foot{font:7px var(--sans);letter-spacing:.16em;color:#718b6b}
+.sdg-ui-card strong{font:500 clamp(25px,4vw,43px)/.98 var(--serif);letter-spacing:-.04em}
+.sdg-ui-line{height:3px;width:42%;background:#a9b99e}
+.sdg-orbit{position:absolute;right:5%;top:-13px;width:118px;height:118px;border:1px solid #58715e;border-radius:50%;display:grid;place-items:center;color:#385943;font:500 58px var(--serif);transform:rotate(9deg)}
+.sdg-equal{position:absolute;left:7%;bottom:2px;color:#496c54;font:60px var(--sans);transform:rotate(-8deg)}
+.sdg-dot{position:absolute;width:13px;height:13px;border-radius:50%;background:#a6b99f}
+.sdg-dot-one{left:16%;top:10%}.sdg-dot-two{right:15%;bottom:8%;width:8px;height:8px;background:#b78a62}
+.sdg-cover-title{position:absolute;left:30px;bottom:65px;z-index:1;color:#263a32;font:500 clamp(19px,3vw,30px)/1 var(--serif);letter-spacing:-.03em}
+.sdg-cover-title span{display:block;margin-top:7px;font:7px var(--sans);letter-spacing:.14em;color:#506b56;text-transform:uppercase}
+.sdg-project-art .art-bottom{color:#405b4b}
+.sdg-project-art .art-bottom b{border-color:#58715e}
+@media(max-width:700px){.sdg-cover-visual{inset:45px 5% 58px}.sdg-ui-card{width:70%;min-height:170px;padding:19px 20px}.sdg-orbit{width:85px;height:85px;font-size:42px;right:0}.sdg-equal{font-size:45px}.sdg-cover-title{left:22px;bottom:62px}.sdg-cover-title span{font-size:6px}}
