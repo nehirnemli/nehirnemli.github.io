@@ -1,26 +1,24 @@
-# Asset Based — Island of Small Stories
+# Asset Based · Island of Small Stories
 
-**Course:** NMED 3203 · In-Class Make-up Assignment  
 **Premise:** Asset Based
 
 ## What I made
-An original interactive scene assembled from character assets.
+A small interactive island scene in which four character roles contribute fragments to a shared story.
 
 ## What changed
-I created a new interaction and response rule for this premise rather than leaving the original example unchanged. The page is self-contained and uses HTML, CSS and JavaScript.
+The scene combines a traveler, keeper, gardener and moon into one new narrative setting. Selecting a character reveals that character's story fragment.
 
 ## How to use
-Open the page and follow the on-screen instruction. Use the buttons, keyboard or pointer to trigger the interaction. The response is visible on the page.
+Select a character in the island scene to reveal their line.
 
-## Input → rule → response
-See the on-page explanation/diagram. The interaction is designed so the visitor can understand how their action changes the system.
+## Asset use and credits
+The intended character assets are from the Interaction Island asset collection. The published page must include the corresponding supplied character image files in its `assets` folder for this work to meet the asset-use requirement.
 
-## Quick participant check
-**To complete before presentation:** ask one person to try the page without explaining it first. Record what they did, what they expected, and whether the response was clear. Do not report a test that has not been conducted.
+## Participant check
+A participant test still needs to be conducted and recorded before claiming user-test results.
 
-## AI use note
-AI assistance was used to help draft and debug parts of the HTML, CSS and JavaScript. The interaction concept and final choices were reviewed for this course submission.
+## AI use
+ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I kept the interaction simple and changed the initial decorative scene into a selectable character/story interaction.
 
 ## Credits
-- Interactive Media Applications lab., Mert Seven, PhD — course premise and reference materials.
-- Interactive Media Applications lab., Mert Seven, PhD — course asset collection and character concepts.
+Interactive Media Applications lab., Mert Seven, PhD.
