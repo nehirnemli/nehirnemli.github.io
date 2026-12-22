@@ -1,26 +1,24 @@
-# Feedback — Visible Sequencer
+# Feedback · Visible Sequencer
 
-**Course:** NMED 3203 · In-Class Make-up Assignment  
 **Premise:** Feedback
 
 ## What I made
-A sequence reveals its pattern, current step and next event.
+An eight-step sequence with visible state information.
 
 ## What changed
-I created a new interaction and response rule for this premise rather than leaving the original example unchanged. The page is self-contained and uses HTML, CSS and JavaScript.
+The page exposes the playhead, active-note count and next event. The participant can also edit the pattern and hear the change.
 
 ## How to use
-Open the page and follow the on-screen instruction. Use the buttons, keyboard or pointer to trigger the interaction. The response is visible on the page.
+Select “Play sequence” to start or stop the loop. Select any step to toggle it, or choose “Change pattern” to alter the pattern.
 
-## Input → rule → response
-See the on-page explanation/diagram. The interaction is designed so the visitor can understand how their action changes the system.
+## Before / after comparison
+Before: the sound loop gives little information about which step is active or what will happen next. After: the highlighted playhead, active-note count and next-event label make the sequence state readable.
 
-## Quick participant check
-**To complete before presentation:** ask one person to try the page without explaining it first. Record what they did, what they expected, and whether the response was clear. Do not report a test that has not been conducted.
+## Participant check
+A participant test still needs to be conducted and recorded before claiming user-test results.
 
-## AI use note
-AI assistance was used to help draft and debug parts of the HTML, CSS and JavaScript. The interaction concept and final choices were reviewed for this course submission.
+## AI use
+ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I added the explicit “next event” indicator because a playhead alone did not explain what the participant could expect next.
 
 ## Credits
-- Interactive Media Applications lab., Mert Seven, PhD — course premise and reference materials.
-
+Interactive Media Applications lab., Mert Seven, PhD.
