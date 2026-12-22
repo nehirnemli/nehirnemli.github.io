@@ -110,3 +110,9 @@
 .archive-getir .archive-reveal{background:#d9cbb7}
 .archive-podcast .archive-reveal{background:#eee6d9}
 .archive-museum .archive-reveal{background:#51282c}
+
+
+/* Subtle cursor sparkle trail — desktop only, using the portfolio palette. */
+.cursor-sparkle{position:fixed;left:0;top:0;width:7px;height:7px;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);animation:cursorSparkle .65s ease-out forwards;box-shadow:0 0 9px currentColor;opacity:.9}
+@keyframes cursorSparkle{0%{opacity:.9;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(calc(-50% + var(--drift-x)),calc(-50% + var(--drift-y))) scale(.15)}}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-sparkle{display:none!important}}
