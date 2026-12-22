@@ -1,26 +1,24 @@
-# Temporality — Echo Trail
+# Temporality · Echo Trail
 
-**Course:** NMED 3203 · In-Class Make-up Assignment  
 **Premise:** Temporality
 
 ## What I made
-A delayed echo replays your recent path as a moving memory.
+A pointer-trail interaction in which the recent past returns as a delayed echo.
 
 ## What changed
-I created a new interaction and response rule for this premise rather than leaving the original example unchanged. The page is self-contained and uses HTML, CSS and JavaScript.
+The system stores pointer positions for three seconds. Positions older than 0.9 seconds form a past trail; the latest stored point is shown with an age label and fades as it gets older.
 
 ## How to use
-Open the page and follow the on-screen instruction. Use the buttons, keyboard or pointer to trigger the interaction. The response is visible on the page.
+Move a pointer or finger across the field. Watch the delayed trail, then select “Clear stored history” to remove the recorded past.
 
-## Input → rule → response
-See the on-page explanation/diagram. The interaction is designed so the visitor can understand how their action changes the system.
+## Present action and stored history
+Present action: current pointer position → stored history: sampled positions from the last three seconds → past response: delayed trail and fading marker.
 
-## Quick participant check
-**To complete before presentation:** ask one person to try the page without explaining it first. Record what they did, what they expected, and whether the response was clear. Do not report a test that has not been conducted.
+## Participant check
+A participant test still needs to be conducted and recorded before claiming user-test results.
 
-## AI use note
-AI assistance was used to help draft and debug parts of the HTML, CSS and JavaScript. The interaction concept and final choices were reviewed for this course submission.
+## AI use
+ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I changed a simple delayed marker into a stored trail with an age label and fading response so the past is visibly treated differently from the present.
 
 ## Credits
-- Interactive Media Applications lab., Mert Seven, PhD — course premise and reference materials.
-
+Interactive Media Applications lab., Mert Seven, PhD.
