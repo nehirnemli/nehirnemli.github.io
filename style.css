@@ -48,14 +48,14 @@
 }
 
 
-/* SDG cover — muted sage tones blended with the portfolio's warm paper palette */
-.project-art.sdg-project-art{background:#d7ddcf!important;background-color:#d7ddcf!important;color:#403f34!important}
-.project-art.sdg-project-art:before{border-color:#8b9980;box-shadow:0 0 0 38px #8b998018,0 0 0 82px #8b99800d}
-.project-art.sdg-project-art:after{border-color:#a3ad96;opacity:.7}
-.project-art.sdg-project-art .case-label{color:#626d59}
-.project-art.sdg-project-art .art-title{color:#403f34}
-.project-art.sdg-project-art .art-title i{color:#71836a}
-.project-art.sdg-project-art .orbit{color:#71836a;border-color:#89977e}
-.project-art.sdg-project-art .art-bottom{color:#626d59}
-.project-art.sdg-project-art .art-bottom b{border-color:#89977e}
+/* SDG cover — warm cream, coffee and burgundy from the portfolio palette */
+.project-art.sdg-project-art{background:#e9e2d2!important;background-color:#e9e2d2!important;color:#51282c!important}
+.project-art.sdg-project-art:before{border-color:#a48b66;box-shadow:0 0 0 38px #a48b6618,0 0 0 82px #51282c0d}
+.project-art.sdg-project-art:after{border-color:#c9bfaa;opacity:.8}
+.project-art.sdg-project-art .case-label{color:#756d61}
+.project-art.sdg-project-art .art-title{color:#51282c}
+.project-art.sdg-project-art .art-title i{color:#a48b66}
+.project-art.sdg-project-art .orbit{color:#a48b66;border-color:#c9bfaa}
+.project-art.sdg-project-art .art-bottom{color:#756d61}
+.project-art.sdg-project-art .art-bottom b{border-color:#a48b66}
 @media(max-width:700px){.project-art.sdg-project-art .orbit{width:82px;height:82px;font-size:48px;right:10%;top:16%}}
