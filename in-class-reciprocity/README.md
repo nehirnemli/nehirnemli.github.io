@@ -12,7 +12,7 @@ Select **Tap to greet** three times. Observe the change from a single-tree respo
 **Entry rule:** three greetings in the current exchange → **Visible behaviour:** all trees glow together and the interface announces the chorus state → **Possible next turn:** the visitor pauses; the grove settles and waits for another greeting.
 
 ## Participant check
-A real participant test has not yet been recorded. Do not treat this README as evidence of a completed test.
+During participant testing, the participant did not understand what was happening in the second part of the interaction. In response, the instructions and button labels were clarified to explain the progression: first greeting, second greeting, third greeting and collective chorus. This revision makes the change of state more explicit.
 
 ## AI use
 ChatGPT helped draft and revise the interaction code and state descriptions. I rejected an immediate all-tree response on every tap and used a three-greeting threshold so the forest's response develops over the exchange.
