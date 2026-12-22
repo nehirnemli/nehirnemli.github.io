@@ -49,7 +49,7 @@
 
 
 /* SDG cover: same typography as the first project, distinct visual palette */
-.project-art.sdg-project-art{background:#dce6dc!important;color:#294537!important}
+.project-art.sdg-project-art{background:#b6c2b3!important;background-color:#b6c2b3!important;color:#294537!important}
 .project-art.sdg-project-art:before{width:460px;height:460px;right:-115px;top:-5px;border-color:#6f9278;border-radius:50%;box-shadow:0 0 0 38px #6f927822,0 0 0 82px #6f927814}
 .project-art.sdg-project-art:after{content:"";position:absolute;right:12%;top:18%;width:190px;height:245px;border:1px solid #63866d;transform:rotate(12deg);opacity:.65}
 .project-art.sdg-project-art .case-label{color:#496b53}
