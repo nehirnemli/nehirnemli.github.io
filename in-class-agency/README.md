@@ -1,26 +1,24 @@
-# Agency — Key Orchestra
+# Agency · Key Orchestra
 
-**Course:** NMED 3203 · In-Class Make-up Assignment  
 **Premise:** Agency
 
 ## What I made
-Choose how much of the orchestra your action controls.
+A keyboard orchestra in which the kind of key pressed determines the instrument family that responds.
 
 ## What changed
-I created a new interaction and response rule for this premise rather than leaving the original example unchanged. The page is self-contained and uses HTML, CSS and JavaScript.
+I replaced a generic one-key/one-response mapping with a family mapping: vowels activate bells, consonants activate drums, and number keys activate strings. The visitor can also switch to single-musician or full-orchestra modes.
 
 ## How to use
-Open the page and follow the on-screen instruction. Use the buttons, keyboard or pointer to trigger the interaction. The response is visible on the page.
+Press a letter or number key, or tap a tile. Use the mode controls to compare the amount of control.
 
 ## Input → rule → response
-See the on-page explanation/diagram. The interaction is designed so the visitor can understand how their action changes the system.
+Keydown/tap → vowel/consonant/number classification → matching instrument family lights up and plays a tone.
 
-## Quick participant check
-**To complete before presentation:** ask one person to try the page without explaining it first. Record what they did, what they expected, and whether the response was clear. Do not report a test that has not been conducted.
+## Participant check
+A participant test still needs to be conducted and recorded before claiming user-test results.
 
-## AI use note
-AI assistance was used to help draft and debug parts of the HTML, CSS and JavaScript. The interaction concept and final choices were reviewed for this course submission.
+## AI use
+ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I rejected a generic mapping where every key triggered the same response and specified separate vowel, consonant and number rules instead.
 
 ## Credits
-- Interactive Media Applications lab., Mert Seven, PhD — course premise and reference materials.
-
+Interactive Media Applications lab., Mert Seven, PhD.
