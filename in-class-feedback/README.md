@@ -14,7 +14,7 @@ Select **Play sequence** to start or stop the loop. Select individual step tiles
 **After:** the highlighted playhead shows the current step; the active-notes counter reports the number of enabled steps; the next-event label reports ON or REST for the upcoming step.
 
 ## Participant check
-A real participant test has not yet been recorded. Do not treat this README as evidence of a completed test.
+During participant testing, the participant did not understand the purpose of the third project/interaction. In response, the introductory explanation and labels were clarified to state that the participant is editing and observing an eight-step music loop: active (gold) steps make sound, inactive (purple) steps are rests, and the moving highlight shows the current beat. The counters explain the active-note count and next beat.
 
 ## AI use
 ChatGPT helped draft and revise the interface and state-update code. I rejected a display that only showed a generic “playing” message and specified separate indicators for current step, active-note count, and next event.
