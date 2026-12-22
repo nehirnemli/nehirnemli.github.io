@@ -1,24 +1,21 @@
 # Reciprocity · Listening Grove
 
-**Premise:** Reciprocity
-
-## What I made
-An interactive grove that changes its response as the visitor returns and greets it.
+**Premise:** Reciprocity — the forest responds to repeated presence rather than treating every visit as an isolated event.
 
 ## What changed
-I added a chorus response state. The first two greetings make individual trees respond; the third greeting moves the grove into a shared response. A pause then makes the grove settle while retaining the exchange until reset.
+A new chorus response state was added. The forest counts greetings; after the third greeting it enters a collective response in which all trees glow and sway. A pause moves the forest into a resting state, and the visitor can begin a new exchange.
 
 ## How to use
-Select “Tap to greet” three times. Then select “Pause / listen” to see the next response state. “Begin again” resets the exchange.
+Select **Tap to greet** three times. Observe the change from a single-tree response to the collective chorus. Select **Pause / listen** to settle the grove, or **Begin again** to reset.
 
-## Response state
-Entry rule: three greetings → visible behaviour: all trees sway and glow together → possible next turn: visitor pauses and the grove settles.
+## State rule
+**Entry rule:** three greetings in the current exchange → **Visible behaviour:** all trees glow together and the interface announces the chorus state → **Possible next turn:** the visitor pauses; the grove settles and waits for another greeting.
 
 ## Participant check
-A participant test still needs to be conducted and recorded before claiming user-test results.
+A real participant test has not yet been recorded. Do not treat this README as evidence of a completed test.
 
 ## AI use
-ChatGPT was used to help draft and revise HTML, CSS and JavaScript. I changed the initial generic “trees glow” response into a three-stage exchange with a chorus state and a pause/settle next turn.
+ChatGPT helped draft and revise the interaction code and state descriptions. I rejected an immediate all-tree response on every tap and used a three-greeting threshold so the forest's response develops over the exchange.
 
 ## Credits
 Interactive Media Applications lab., Mert Seven, PhD.
