@@ -1,1 +1,42 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asset Based · Island of Small Stories</title><style>*{box-sizing:border-box}body{margin:0;background:#f0e9d9;color:#342c2a;font:16px system-ui;padding:28px;display:grid;place-items:center;min-height:100vh}.wrap{width:min(900px,100%)}h1{font:clamp(42px,8vw,72px) Georgia;margin:8px 0}.island{min-height:360px;height:auto;background:linear-gradient(#c8d9d0 0 55%,#d5bd91 55%);border-radius:28px;position:relative;overflow:hidden;display:flex;align-items:end;justify-content:space-evenly;padding:26px;gap:14px;flex-wrap:wrap}.island:before{content:'';position:absolute;width:80%;height:150px;background:#7f9d7e;border-radius:50%;bottom:30px;left:10%}.character{position:relative;z-index:1;width:clamp(105px,18vw,145px);height:210px;object-fit:contain;background:#fff;border:5px solid #fff;border-radius:14px;cursor:pointer;transition:.25s;filter:drop-shadow(0 8px 5px #3334)}.character:hover{transform:translateY(-14px) rotate(-4deg)}.dialog{background:white;border-radius:14px;padding:18px;margin-top:16px;min-height:70px}.muted{color:#756e62}</style><main class="wrap"><p class="muted">NMED 3203 · ASSET BASED REMIX</p><h1>Island of Small Stories</h1><p>A new scene built by combining four characters from the Interaction Media Applications lab asset collection. Select a character to reveal their part of the island story.</p><section class="island"><img class="character" src="./assets/traveler.png" alt="Traveler character" data-line="The traveler arrives carrying a question."/><img class="character" src="./assets/keeper.png" alt="Keeper character" data-line="The keeper remembers every promise made here."/><img class="character" src="./assets/gardener.png" alt="Gardener character" data-line="The gardener grows paths between strangers."/><img class="character" src="./assets/moon.png" alt="Moon character" data-line="The moon watches the island change at night."/></section><div class="dialog" id="dialog" aria-live="polite">Choose a character to hear their story.</div><p class="muted">Asset credit: Interactive Media Applications lab., Mert Seven, PhD.</p></main><script>document.querySelectorAll('.character').forEach(b=>b.onclick=()=>document.querySelector('#dialog').textContent=b.dataset.line)</script></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Quiet Island · Asset Based</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eee9df;color:#26352f;font:16px/1.6 Georgia,serif}
+main{width:min(980px,calc(100% - 36px));margin:0 auto;padding:38px 0 30px}
+header{max-width:650px;margin:0 auto 25px;text-align:center}
+.kicker{font:11px/1.4 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#748477}
+h1{font:clamp(40px,7vw,64px)/1.05 Georgia,serif;font-weight:400;margin:12px 0}
+.intro{color:#626e64;font-size:17px;margin:0 auto;max-width:560px}
+.scene{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(#c7d7d0 0%,#dce2d5 56%,#d5c39d 56%,#c8ad7e 100%);padding:30px 22px 20px;box-shadow:0 18px 45px #45534718}
+.sun{position:absolute;width:76px;height:76px;border-radius:50%;background:#f4e6b8;right:12%;top:30px;opacity:.9}
+.hill{position:absolute;bottom:75px;left:8%;width:84%;height:120px;background:#8fa68a;border-radius:50% 50% 30% 30%}
+.hill:after{content:"";position:absolute;left:16%;top:30px;width:70%;height:90px;border-radius:50%;background:#a8b89a}
+.cast{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
+.person{border:1px solid #ffffff90;background:#f7f4ecdd;border-radius:15px;padding:12px 8px 10px;text-align:center;cursor:pointer;color:#28372f;transition:transform .2s,background .2s;min-width:0}
+.person:hover,.person:focus-visible{transform:translateY(-6px);background:#fff;outline:2px solid #788d75;outline-offset:2px}
+.person img{display:block;width:100%;height:190px;object-fit:contain;mix-blend-mode:multiply}
+.person strong{display:block;font:15px system-ui,sans-serif;margin-top:4px}
+.person small{font:11px system-ui,sans-serif;color:#748074}
+.story{margin:18px auto 0;max-width:720px;min-height:112px;padding:20px 24px;background:#fffdf8;border:1px solid #e2ddd1;border-radius:16px}
+.story-label{font:10px system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#829080}
+.story h2{font:24px Georgia,serif;font-weight:400;margin:3px 0 5px}
+.story p{margin:0;color:#59645b}
+footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:18px 4px 0;color:#778075;font:11px/1.5 system-ui,sans-serif}
+@media(max-width:620px){main{padding-top:25px}.scene{padding:20px 12px 14px}.cast{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.person img{height:155px}.hill{bottom:48px;height:110px}.story{padding:17px}.intro{font-size:15px}}
+</style>
+</head>
+<body><main>
+<header><div class="kicker">NMED 3203 · Asset Based</div><h1>The Quiet Island</h1><p class="intro">Four strangers arrive on a small island. Each one carries a different piece of the story. Select a character to discover what brought them here.</p></header>
+<section class="scene" aria-label="The island and its four characters"><div class="sun"></div><div class="hill"></div>
+<div class="cast">
+<button class="person" data-title="The Traveler" data-story="The traveler came looking for a place to begin again. A folded map in their pocket marks a path that does not appear on any chart."><img src="./assets/traveler.png" alt="Traveler"><strong>Traveler</strong><small>the one who arrived</small></button>
+<button class="person" data-title="The Keeper" data-story="The keeper watches over the island’s old stories. They know that every visitor leaves something behind, even when they take nothing with them."><img src="./assets/keeper.png" alt="Keeper"><strong>Keeper</strong><small>the one who remembers</small></button>
+<button class="person" data-title="The Gardener" data-story="The gardener tends the quiet paths between the island’s places. Wherever someone feels lost, a new path begins to grow."><img src="./assets/gardener.png" alt="Gardener"><strong>Gardener</strong><small>the one who connects</small></button>
+<button class="person" data-title="The Moon" data-story="The moon is the island’s night-time visitor. It sees the things that change after sunset, and keeps the island company until morning."><img src="./assets/moon.png" alt="Moon"><strong>Moon</strong><small>the one who watches</small></button>
+</div></section>
+<section class="story" aria-live="polite"><div class="story-label">A story from the island</div><h2 id="story-title">Choose someone to meet</h2><p id="story-text">Select one of the four characters above. Their part of the island’s story will appear here.</p></section>
+<footer><span>An original scene made with Interaction Island character assets.</span><span>Credit: Interactive Media Applications lab., Mert Seven, PhD.</span></footer>
+</main><script>document.querySelectorAll('.person').forEach(button=>button.addEventListener('click',()=>{document.querySelector('#story-title').textContent=button.dataset.title;document.querySelector('#story-text').textContent=button.dataset.story;}));</script></body></html>
